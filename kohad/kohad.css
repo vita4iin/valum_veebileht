@@ -62,8 +62,16 @@ button {
   color: #fff;
 }
 
-.grid-item.varsti {
-  justify-content: center;
+#raadi {
+  justify-content: flex-start;
+  padding-bottom: 81px;
+}
+
+#raadi::before {
+  content: "";
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #333;
 }
 
 .filters {
