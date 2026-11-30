@@ -4,13 +4,22 @@ Rühmatöö aines Sissejuhatus erialasse (LTAT.03.002). Rühm **valum**.
 
 ## Mida veebileht tutvustab?
 
-"Padel Tartus" on algaja juhend padeli mängimiseks Tartus. Leht vastab kolmele küsimusele: mis on padel, kus Tartus mängida ja kuidas mängida.
+"Padel Tartus" on algaja juhend padeli mängimiseks Tartus. Leht vastab kahele küsimusele: kus Tartus padelit mängida ja kuidas mängida.
 
-Veebilehel on kolm lehte ühise päise (logo, navigatsioon) ja jalusega:
+Veebilehel on kolm lehte:
 
-1. **Avaleht** – padeli tutvustus, pildikarussell (JS), video ja viited alalehtedele.
-2. **Kus mängida** – Tartu väljakud koos aadressi, väljakute arvu ja broneerimislingiga, sise- ja välisväljakute filter (JS) ning kaart.
-3. **Õpi mängima** – reeglid, punktiarvestus, interaktiivne skooriloendur (JS), põhilöögid ja varustus.
+1. **Avaleht** (`index.html`) – tervitus ja nupud alalehtedele.
+2. **Kus mängida** (`kohad/kohad.html`) – Tartu ja lähiümbruse padeliväljakud koos aadressi, väljakute arvu, lahtiolekuaegade ja Playtomicu broneerimislingiga. Sise- ja väliväljakute filter (JS, MixItUp).
+3. **Kuidas mängida** (`kuidas mängida/kuidas-mangida.html`) – väljak, serv, ralli ja seinad, punktiarvestus, kiirjuhend ja õppevideo. Kerimise edenemisriba ja sektsioonide sisseilmumise animatsioon (JS).
+
+## Failide struktuur
+
+| Fail | Sisu |
+|---|---|
+| `style.css` | Kõigi lehtede ühine stiil (päis, navigatsioon, jalus) |
+| `index.html`, `avaleht/` | Avalehe HTML, CSS, JS ja taustapilt |
+| `kohad/` | "Kus mängida" HTML, CSS, JS ja pildid |
+| `kuidas mängida/` | "Kuidas mängida" HTML, CSS, JS ja pildid |
 
 ## Tiimiliikmed
 
@@ -31,15 +40,21 @@ Tabelis on iga ülesande vastutaja ja liikmete panus punktides.
 | GitHubi repo + README | 03.11 | Trevor | 1 | 3 | 1 |
 | Esitluse kuupäeva valimine | 06.11 | Trevor | 1 | 0 | 0 |
 | Vahearuanne | 09.11 | Tahvo | 2 | 2 | 2 |
-| Avaleht + pildikarussell | 20.11 | Rasmus | 1 | 1 | 12 |
+| Avaleht | 20.11 | Rasmus | 1 | 1 | 12 |
 | Kus mängida + filter | 20.11 | Trevor | 12 | 1 | 1 |
-| Õpi mängima + skooriloendur | 20.11 | Tahvo | 1 | 12 | 1 |
+| Kuidas mängida + kerimisriba ja animatsioonid | 20.11 | Tahvo | 1 | 12 | 1 |
 | Iganädalased koosolekud | kuni 27.11 | Tahvo | 4 | 4 | 4 |
 | Lehe avaldamise koha valimine | 28.11 | Rasmus | 1 | 1 | 3 |
 | **Kokku** | **< 30.11** | | **28** | **28** | **28** |
 
-Iga liige vastutab ühe alalehe ja selle JavaScripti funktsionaalsuse eest:
+Iga liige vastutab ühe lehe ja selle JavaScripti eest:
 
 - **Trevor** – "Kus mängida" leht ja filter, rühmasisene infovahetus, plaani esitamine, GitHubi repo.
-- **Tahvo** – "Õpi mängima" leht ja skooriloendur, vahearuanne, koosolekute korraldamine.
-- **Rasmus** – Avaleht ja pildikarussell, tähtaegade jälgimine, lehe avaldamine.
+- **Tahvo** – "Kuidas mängida" leht, kerimisriba ja animatsioonid, vahearuanne, koosolekute korraldamine.
+- **Rasmus** – avaleht, tähtaegade jälgimine, lehe avaldamine.
+
+## Kasutatud välised allikad
+
+- [MixItUp 3](https://www.kunkalabs.com/mixitup/) (KunkaLabs) – kohtade filtreerimine.
+- [Playtomic](https://playtomic.com/) – väljakute fotod ja info.
+- YouTube – padeli reeglite õppevideo.

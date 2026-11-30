@@ -1,3 +1,5 @@
+// Autor: Tahvo Riso
+
 const revealSections = document.querySelectorAll(
   "#valjak, #serv, #ralli, #skoor, #start"
 );
