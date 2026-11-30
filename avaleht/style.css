@@ -1,16 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
-    margin: 40px;
-    background-color: #f4f4f4;
-    color: #222;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
 }
 
-h1 {
-    color: #1a73e8;
+header {
+    color: white;
+    padding: 60px 20px;
 }
 
-button {
-    padding: 10px 16px;
-    font-size: 16px;
-    cursor: pointer;
+header h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+main {
+    flex: 1;
+    padding: 80px 20px;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("Pilt_3palli.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(4px);
+    opacity: 0.35;
+    z-index: -1;
+}
+
+main > * {
+    position: relative;
+    z-index: 1;
+}
+
+main h2 {
+    font-size: 26px;
+    margin-bottom: 40px;
+    color: #1e293b;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.button {
+    display: inline-block;
+    background-color: #022164;
+    color: white;
+    text-decoration: none;
+    padding: 16px 30px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #041135;
+    transform: translateY(-3px);
+}
+
+footer {
+    color: white;
+    padding: 20px;
+    font-size: 14px;
 }
