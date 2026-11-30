@@ -58,3 +58,4 @@ Iga liige vastutab ühe lehe ja selle JavaScripti eest:
 - [MixItUp 3](https://www.kunkalabs.com/mixitup/) (KunkaLabs) – kohtade filtreerimine.
 - [Playtomic](https://playtomic.com/) – väljakute fotod ja info.
 - YouTube – padeli reeglite õppevideo.
+- Copilot – Kuidas mängida pildid.
