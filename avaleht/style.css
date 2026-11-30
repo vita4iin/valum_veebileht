@@ -33,6 +33,8 @@ main {
     position: relative;
     isolation: isolate;
     overflow: hidden;
+    max-width: none;
+    margin: 0;
 }
 
 main::before {

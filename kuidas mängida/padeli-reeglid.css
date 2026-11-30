@@ -1,10 +1,10 @@
 :root {
-  --green: #123a32;
-  --dark: #0a2823;
-  --cream: #f5f0df;
-  --lime: #d8ff4f;
-  --muted: #bdcec4;
-  --line: 1px solid rgba(245, 240, 223, .18);
+  --green: #ffffff;
+  --dark: #ffffff;
+  --cream: #171511;
+  --lime: #688307;
+  --muted: #000000;
+  --line: 1px solid rgba(12, 11, 8, 0.18);
 }
 
 * { 

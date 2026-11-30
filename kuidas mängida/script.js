@@ -30,6 +30,11 @@ revealSections.forEach(section => {
   }
 });
 
+// Üleval olev kood kuvab sektsioonid aeglase animatsiooniga, kui need ilmuvad vaatevälja. Kui sektsioon on juba nähtav, lisatakse sellele kohe klass "is-visible", muidu jälgitakse seda IntersectionObserveriga.
+
+
+// All olev kood on seotud progressi riba kuvamisega lehe kerimise ajal. See arvutab, kui palju lehte on keritud, ja uuendab progressi riba laiust vastavalt sellele protsendile. 
+
 const progressBar = document.getElementById("progress");
 const progress = document.querySelector("#progress");
 window.addEventListener("scroll", function() {
